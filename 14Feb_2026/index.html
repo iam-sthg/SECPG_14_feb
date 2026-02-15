@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css">
+    
+    <title>SECPG</title>
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <ul class="nav_list">
+                <li class="nav_item">
+                    <a href="heart.html" class="nav_link">Our Heart</a>
+                </li>
+                <li class="nav_item">
+                    <a href="fecha.html" class="nav_link fecha">20/12/2026</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="carrusel">
+            <div class="group">
+                <div class="card z"></div>
+                <div class="card x"></div>
+                <div class="card y"></div>
+                <div class="card v"></div>
+                <div class="card u"></div>
+                <div class="card t"></div>
+                <div class="card s"></div>
+                <div class="card r"></div>
+                <div class="card q"></div>
+                <div class="card p"></div>
+                <div class="card o"></div>
+                <div class="card n"></div>
+                <div class="card m"></div>
+                <div class="card l"></div>
+                <div class="card k"></div>
+                <div class="card j"></div>
+                <div class="card i"></div>
+                <div class="card h"></div>
+                <div class="card g"></div>
+                <div class="card f"></div>
+            </div>
+            <div aria-hidden class="group">
+                <div class="card e"></div>
+                <div class="card d"></div>
+                <div class="card c"></div>
+                <div class="card b"></div>
+                <div class="card a"></div>
+                <div class="card a1"></div>
+                <div class="card a2"></div>
+                <div class="card a3"></div>
+                <div class="card a4"></div>
+                <div class="card a5"></div>
+                <div class="card a6"></div>
+                <div class="card a7"></div>
+                <div class="card a8"></div>
+                <div class="card a9"></div>
+                <div class="card a10"></div>
+                <div class="card a11"></div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <nav class="navf">
+            <ul class="nav_list">
+                <li class="nav_item">
+                    <button onclick="activarMusica()" class="nav_link on">Saturno</button>
+                </li>
+                <li class="nav_item">
+                    <button onclick="pausarMusica()" class="nav_link off">Off</button>
+                </li>
+            </ul>
+        </nav>
+
+        
+
+        <audio id="Music" loop style="display: none;">
+            <source src="./music/Saturno_RafaEspino.mp3" type="audio/mpeg">
+        </audio>
+        <script src="script.js"></script>
+    </footer>
+</body>
+</html>

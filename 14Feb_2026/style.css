@@ -1,0 +1,431 @@
+* {
+    font-family: Something-Montserrat, sans-serif;
+}
+
+html body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at center, #502,#000);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.nav {
+    border-bottom: 4px solid transparent;
+    border-image: linear-gradient(45deg, #210,#612,#210) 1;
+}
+
+.navf {
+    border-top: 4px solid transparent;
+    border-image: linear-gradient(45deg, #210,#612,#210) 1;
+}
+
+.nav_list {
+    margin: 0;
+    text-align: center;
+    padding: 0;
+}
+
+.nav_item {
+    display: inline-block;
+}
+
+.nav_link {
+    font-weight: 400;
+    font-size: 18px;
+    margin: 7px;
+    padding: 5px;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    background-color: transparent;
+}
+
+.nav_link::after {
+    content: " 💙";
+}
+
+button {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+}
+
+button:hover {
+    color: #912;
+}
+
+button:active {
+    transform: scale(0.98);
+    color: #912;
+}
+
+.fecha {
+    font-weight: 600;
+}
+
+.main {
+    background-color: transparent;
+    text-align: center;
+    height: 100%;
+    width: 100vw;
+}
+
+.main-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.text {
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    display: inline-block;
+    width: 80%;
+    line-height: 1.5;
+}
+
+.contador {
+    text-align: center;
+    padding: 10px 15px;
+}
+
+.text2 {
+    font-family: Something-Montserrat;
+    font-weight: 400;
+    line-height: 1.7;
+    margin: 0;
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 40px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    margin-top: 10px;
+}
+
+.tiempo {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.caja {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px 35px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    min-width: 95px;
+}
+
+.caja span {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #ffd700;
+    display: block;
+    line-height: 1;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.caja p {
+    color: rgba(255, 255, 255, 0.7);
+    margin: 10px 0 0;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.total {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.1rem;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+
+.total span {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+span {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.carrusel {
+    margin: 100px auto;
+    width: 90%;
+    border-radius: 35px;
+    display: flex;
+    overflow-x: auto;
+    box-shadow: 0 0 35px #812;  /* Sombra amarilla difuminada */
+}
+
+.carrusel::-webkit-scrollbar {
+    display: none;
+}
+
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 120s infinite linear;
+    padding-right: 1em;
+}
+
+.card {
+    width: 2.5em;
+    height: 5em;
+    padding: 1em;
+    background-color: #432;
+    font-size: 3em;
+    border-radius: .7em;
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%}
+}
+
+.z {
+    background-image: url(./imgs/z.jpeg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.y {
+    background-image: url(./imgs/y.jpeg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.x {
+    background-image: url(./imgs/x.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.v {
+    background-image: url(./imgs/v.jpeg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.u {
+    background-image: url(./imgs/u.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.t {
+    background-image: url(./imgs/t.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.s {
+    background-image: url(./imgs/s.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.r {
+    background-image: url(./imgs/r.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.q {
+    background-image: url(./imgs/q.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.p {
+    background-image: url(./imgs/p.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.o {
+    background-image: url(./imgs/o.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.n {
+    background-image: url(./imgs/n.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.m {
+    background-image: url(./imgs/m.jpg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+.l {
+    background-image: url(./imgs/l.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.k {
+    background-image: url(./imgs/k.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.j {
+    background-image: url(./imgs/j.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.i {
+    background-image: url(./imgs/i.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.h {
+    background-image: url(./imgs/h.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.g {
+    background-image: url(./imgs/g.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.f {
+    background-image: url(./imgs/f.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.e {
+    background-image: url(./imgs/e.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.d {
+    background-image: url(./imgs/d.jpg);
+    background-size: contain;
+    background-position: center;
+}
+
+.c {
+    background-image: url(./imgs/c.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.b {
+    background-image: url(./imgs/b.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a {
+    background-image: url(./imgs/a.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a1 {
+    background-image: url(./imgs/1.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a2 {
+    background-image: url(./imgs/2.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a3 {
+    background-image: url(./imgs/3.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a4 {
+    background-image: url(./imgs/4.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a5 {
+    background-image: url(./imgs/5.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a6 {
+    background-image: url(./imgs/6.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a7 {
+    background-image: url(./imgs/7.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a8 {
+    background-image: url(./imgs/8.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a9 {
+    background-image: url(./imgs/9.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a10 {
+    background-image: url(./imgs/10.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.a11 {
+    background-image: url(./imgs/11.jpeg);
+    background-size: contain;
+    background-position: center;
+}
